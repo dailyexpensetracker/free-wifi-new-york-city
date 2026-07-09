@@ -64,3 +64,4 @@ This project is licensed under the open-source MIT License guidelines for univer
 ### Acknowledgments
 * **City of New York:** For provisioning the open-source infrastructure records powering this tool.
 * **OpenStreetMap Contributors:** For providing the structural geographic map tile imagery used across the application.
+  
