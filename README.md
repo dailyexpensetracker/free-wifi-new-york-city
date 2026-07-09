@@ -12,7 +12,7 @@ The project resolves data fragmentation by mapping out critical telecommunicatio
 
 Navigating a dense urban area requires reliable, real-time connectivity data. While there is abundant **free wifi in nyc**, locating a stable network terminal on the go can be challenging without unified geospatial visualizers. 
 
-[WiFiNYC.App](https://wifinyc.app) operates as a responsive web platform to resolve these challenges, providing users with:
+**[WiFiNYC.App](https://wifinyc.app)** operates as a responsive web platform to resolve these challenges, providing users with:
 * **Infrastructure Auditing:** A comprehensive list of public **link nyc locations** mapped dynamically.
 * **Proximity Computations:** Fast, client-side queries to pinpoint a terminal or find a functional **link nyc near me**.
 * **Offline Access Fallbacks:** Local browser caching architectures built to load a responsive **linknyc map** even inside subway dead zones.
