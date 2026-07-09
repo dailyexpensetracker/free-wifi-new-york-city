@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dailyexpensetracker.github.io/free-wifi-new-york-city/sitemap.xml
